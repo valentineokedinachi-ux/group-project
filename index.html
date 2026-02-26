@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Care Health Center</title>
+</head>
+<body>
+    <header>
+        <h1>Life Care Health Center</h1>
+        <p>Your Health, Our Priority</p>
+<!--we were asked to use at least 5 anchor links. We used six, thats more than enough, providing all the sections in our page in the same file using our internal anchor link (#)-->
+        <nav>
+            <ul>
+                <li> <a href="#home">Home Section</a></li>
+                <li> <a href="#services">Services</a></li>
+                <li> <a href="#doctors">Doctors</a></li>
+                <li> <a href="#appointment">Book Appointment</a></li>
+                <li> <a href="#health-tips">Health-tips</a></li>
+                <li> <a href="#contact">Contact Us</a></li>
+
+            </ul>
+        </nav>
+    </header>
+<!--Our Home section containing brief review of LIFECARE HEALTH Center-->
+    <main>
+        <section id="home">
+            <h2>Welcome to Lifecare Health Center</h2>
+            <p>At <strong>Life Care Health Center</strong>, we are commited to providing quality healthcare services to individuals and families in our community</p>
+            <p>
+                Our team of experienced medical professionals ensures that every patient recieves personalized and compassionate care.
+            </p>
+            <img src="clinic.jpg.jpg" alt="Life Care Center Building" width="500"  title="LifeCare Health Center-Modern and Trusteed Medical Facility">
+            <img src="clinic2.jpg.jpg" alt="Life Care Center Building" width="500" title="Lifecare Health Center-Your Health, Our Priority">
+
+            <h3>Why Choose Us?</h3>
+            <p>We are specialized with providing you with:</p>
+            <ul>
+                <li>Qualified and experienced Doctors</li>
+                 <li>Modern Medical Equipments</li>
+                 <li>Affordable Healthcare Services</li>
+                 <li>Friendly and Supportive Staffs</li>
+                 <li>Emergency Services Available</li>
+            </ul>
+
+            <!--Section for our medical services available testing our ability to use the description tags(dl,dt, and dd)-->
+
+        </section>
+        <section id="services"><h2>Our Medical Services</h2>
+            <h3>General Healthcare Services </h3>
+            <dl>
+                <dt>General Consultation</dt>
+                <dd>Comprehensive Medical Check-ups and diagonisis for patients of all ages</dd>
+
+                <dt>Laboratory Services</dt>
+                <dd>Accurate diagonistic testing using modern laboratory equipments</dd>
+
+                <dt>Immunization</dt>
+                <dd>Vaccination services for children and adults to prevent diseases</dd>
+            </dl>
+            <h3>Specialized Medical Services</h3>
+            <dl>
+                <dt>Maternity Care</dt>
+                <dd>Prenatal, delivery, and postnatal care for mothers and newborns.</dd>
+
+                <dt>Pediatrics</dt>
+                <dd>Specialized healthcare services for infants, children and adolescents</dd>
+
+                <dt>Cardiology</dt>
+                <dd>diagnosis and treatment of heart-related conditions</dd>
+            </dl>
+
+        <!--our Doctor's table using our names and the names of our trainers wrapped up in a border=1. -->
+
+        </section>
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+            <table border="1">
+                <caption>Meet our Professional Doctors</caption>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Specialization</th>
+                        <th>Qualification</th>
+                        <th>Available Days</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Dr. Okedinachi Valentine</td>
+                        <td>General Practitioneer</td>
+                        <td>MBBS</td>
+                        <td>Mon, Wed, Friday</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dr. Christiana</td>
+                        <td rowspan="2">Pediatrics</td>
+                        <td>MBBS, FWACP</td>
+                        <td>Tue, Thu</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dr. Amadi Samuel</td>
+                        <td>MBBS, MPH</td>
+                        <td>Mon, Thu</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dr. Chinonso Eneh</td>
+                        <td>Cardiology</td>
+                        <td>MBBS, FMCP</td>
+                        <td>Wed, Fri</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dr. Muna</td>
+                        <td>Laboratory</td>
+                        <td>MBBS,FMCP</td>
+                        <td>Mon-Fri</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dr. Chiemezie Uchenwoke</td>
+                        <td>Maternity</td>
+                        <td>MBBS, FMCOG</td>
+                        <td>Tue, Thu, Sat</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+<!--space for the appointment booking form having same names as the Doctor names listed previously above in the Doctor's table, just to maintain professionalism-->
+
+        <section id="appointment">
+            <h2>Book an Appointment</h2>
+         <form>
+        <fieldset>
+            <legend> Appoitment Details
+            </legend>
+            <label for="fullname">FullName:</label>
+            <input type="text" id="fullname" name="fullname"
+            placeholder="Enter Your Fullname Here">
+            <br><br>
+            <label for="Date of Birtth">Date of Birth</label>
+            <input type="date" id="Date"
+            placeholder="Date of Birth"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+            placeholder="Example@gmail.com"><br><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone"
+            placeholder="Phone Number"><br><br>
+            <input type="submit">
+
+            </fieldset>
+            </form><br><br>
+            <form>
+        <fieldset>
+            <legend> Appoitment Date and Time</legend>
+            
+            <label for="date">Date:</label>
+
+            <input type="date" id="date" name="date"><br><br>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time"><br><br>
+            <label for="Doctor">Preferred Doctor</label>
+            <select id="doctor-select">
+
+                <option value="#">Select a Doctor</option>
+                <option value="Dr. Okedinachi Valentine">Dr. Okediachi Valentine</option>
+                <option value="Dr. Christiana">Dr. Christiana</option>
+                <option value="Dr. Amadi Samuel">Dr. Amadi Samuel</option>
+                <option value="Dr. Chininso Eneh">Dr. Chinonso Eneh</option>
+                <option value="Dr. Chimezie Uchenwoke">Dr. Chimezie Uchenwoke</option>
+                 <option value="Dr. Muna">Dr. Muna</option>
+        
+
+            </select><br><br>
+            <label for="Reason for Visit">Reason for Visit:</label>
+            <select id="Reason for visit" name="Reason for visit">
+                <option value="">Select a Reason for visit</option>
+                <option value="Routine Checkup">Routine Checkup</option>
+                <option value="Consultation">Consultation</option>
+                <option value="Follow-up">Follow-up</option>
+                
+            </select><br><br>
+            <label for="patient type">Patient type</label>
+            <input type="radio" id="new-patient" name="patient-type" value="new">
+            <label for="new-patient">New Patient</label>
+            <input type="radio" id="returning-patient" name="patient-type" value="returning">
+            <label for="returning-patient">Returning Patient</label><br><br>
+
+            <label for="insurance">Insurance Available:</label>
+            <input type="checkbox" id="insurance-yes" name="insurance" value="yes">
+            <label for="insurance-yes">Yes</label>
+            <input type="checkbox" id="insurance-no" name="insurance" value="no">
+            <label for="insurance-no">No</label>
+            <br><br>
+            <input type="submit">
+            </section>
+
+<!--Our brief article section which is under our (health-tips section) -->
+
+        <section id="health-tips">
+            <h2>Health-Tips</h2>
+            <article>
+                <h3>Eat Balanced Meals</h3>
+                <p>Make sure to include <strong>vegetables</strong>, <strong>fruits</strong>, <strong>proteins</strong> and <strong>whole grains</strong> in your daily diet to maintain <strong>good health</strong> and prevent <strong>nutrient-defficiency related sicknesses</strong></p>
+            </article>
+
+            <article>
+                <h3>Stay Hydrated</h3>
+                <p>Drink at least <strong>eight glasses</strong> of water daily to keep your body <strong>hydrated</strong> and organs functioning properly.</p>
+            </article>
+
+            <article>
+                <h3>Excercise Regularly</h3>
+                <p>Engage in at least <STRONG>30 minuites</STRONG> moderate physical activities like <strong>early morning joggings</strong>, <strong>pushups</strong>, and <strong>body lifting excercises</strong> every day to strengthen your body and mind and also help in the general flow of blood across the body, preventing strokes and hypertensions <strong>especially in adults</strong>.</p>
+            </article>
+        </section>
+
+        <!--And finally, our footer section wrapped in our Contact page. We also used the &copy tag to show the copyright logo while viewing on our browser to show reality even in fictional webpage..-->
+
+        <footer id="contact">
+            <h2>Contact us </h2>
+            <p>LifeCare Health Center</p>
+            <p>Independent Layout Avenue, Enugu State</p>
+            <p>Email: info@gmail.com</p>
+            <p>Phone: +234 801 234 5678</p>
+
+            <p>&copy; 2026 LifeCare Health Center.
+                 <strong>YOUR 
+                    HEALTH, OUR PRIORITY</strong>
+                </p>All right reserved</p>
+           
+        </footer>
+    </main>
+    
+</body>
+</html>
